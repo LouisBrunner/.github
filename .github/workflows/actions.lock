@@ -17,7 +17,7 @@ workflows:
     '.github/workflows/lint-all.yml': []
     '.github/workflows/lint-biome.yml':
         - 'actions/checkout@v7.0.1'
-        - 'biomejs/setup-biome@v2.7.1'
+        - 'biomejs/setup-biome@v2.8.0'
         - 'louisbrunner/.github@main'
     '.github/workflows/lint-bun.yml':
         - 'actions/checkout@v7.0.1'
@@ -33,7 +33,7 @@ workflows:
     '.github/workflows/lint-rust.yml':
         - 'actions/checkout@v7.0.1'
         - 'dtolnay/rust-toolchain@v1'
-        - 'taiki-e/install-action@v2.90.6'
+        - 'taiki-e/install-action@v2.90.10'
     '.github/workflows/lint-sh.yml':
         - 'actions/checkout@v7.0.1'
         - 'ludeeus/action-shellcheck@2.0.0'
@@ -114,9 +114,9 @@ dependencies:
         commit: 'sha1-aefb0a43c4f5503a91fefb307745c4d51c26ed0e'
         owner_id: 6671489
         repo_id: 240902206
-    'biomejs/setup-biome@v2.7.1':
-        ref: 'v2.7.1'
-        commit: 'sha1-4c91541eaada48f67d7dbd7833600ce162b68f51'
+    'biomejs/setup-biome@v2.8.0':
+        ref: 'v2.8.0'
+        commit: 'sha1-77af1e9ce0cc32955e83b0c3e30c28ae3b81cab7'
         owner_id: 140182603
         repo_id: 693772387
     'docker/login-action@v4.8.0':
@@ -186,9 +186,9 @@ dependencies:
         commit: 'sha1-2da136927bd4a73596db63044b504547c62cb854'
         owner_id: 74564708
         repo_id: 216581567
-    'taiki-e/install-action@v2.90.6':
-        ref: 'v2.90.6'
-        commit: 'sha1-75a7c0f87bd666af3cdb75c5b9e9d03ab6044e6f'
+    'taiki-e/install-action@v2.90.10':
+        ref: 'v2.90.10'
+        commit: 'sha1-893d6ee8d714b6c7dfe2bcd94e5759e9a7958a7e'
         owner_id: 43724913
         repo_id: 442947557
     'tombi-toml/setup-tombi@v1.11.3':

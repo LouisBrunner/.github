@@ -47,7 +47,7 @@ jobs:
 
       - name: Set up Biome
         if: ${{ steps.has-package.outputs.found != 'true' }}
-        uses: biomejs/setup-biome@v2.7.1
+        uses: biomejs/setup-biome@v2.8.0
         with:
           version: ${{ inputs.version }}
 
