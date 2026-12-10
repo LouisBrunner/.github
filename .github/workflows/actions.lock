@@ -33,7 +33,7 @@ workflows:
     '.github/workflows/lint-rust.yml':
         - 'actions/checkout@v7.0.1'
         - 'dtolnay/rust-toolchain@v1'
-        - 'taiki-e/install-action@v2.90.10'
+        - 'taiki-e/install-action@v2.90.12'
     '.github/workflows/lint-sh.yml':
         - 'actions/checkout@v7.0.1'
         - 'ludeeus/action-shellcheck@2.0.0'
@@ -50,7 +50,7 @@ workflows:
         - 'tombi-toml/setup-tombi@v1.11.3'
     '.github/workflows/lint-uv.yml':
         - 'actions/checkout@v7.0.1'
-        - 'astral-sh/setup-uv@v10.4.0'
+        - 'astral-sh/setup-uv@v10.4.2'
     '.github/workflows/skip-check.yml':
         - 'fkirc/skip-duplicate-actions@v5.3.2'
     '.github/workflows/update-tags.yml':
@@ -104,9 +104,9 @@ dependencies:
         repo_id: 496012378
         uses:
             - 'actions/upload-artifact@v4'
-    'astral-sh/setup-uv@v10.4.0':
-        ref: 'v10.4.0'
-        commit: 'sha1-1db35dd8eee11c5894872e0b383ae6c406cf738d'
+    'astral-sh/setup-uv@v10.4.2':
+        ref: 'v10.4.2'
+        commit: 'sha1-36300bab3f61b84e19f32b6bd26b7897f3c7e951'
         owner_id: 115962839
         repo_id: 846733598
     'autero1/action-terragrunt@v3.0.2':
@@ -186,9 +186,9 @@ dependencies:
         commit: 'sha1-2da136927bd4a73596db63044b504547c62cb854'
         owner_id: 74564708
         repo_id: 216581567
-    'taiki-e/install-action@v2.90.10':
-        ref: 'v2.90.10'
-        commit: 'sha1-893d6ee8d714b6c7dfe2bcd94e5759e9a7958a7e'
+    'taiki-e/install-action@v2.90.12':
+        ref: 'v2.90.12'
+        commit: 'sha1-43dc658ea8a4fa76c68a84c0acd17c34169b6e2a'
         owner_id: 43724913
         repo_id: 442947557
     'tombi-toml/setup-tombi@v1.11.3':
