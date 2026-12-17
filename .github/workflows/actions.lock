@@ -33,7 +33,7 @@ workflows:
     '.github/workflows/lint-rust.yml':
         - 'actions/checkout@v7.0.1'
         - 'dtolnay/rust-toolchain@v1'
-        - 'taiki-e/install-action@v2.90.12'
+        - 'taiki-e/install-action@v2.90.18'
     '.github/workflows/lint-sh.yml':
         - 'actions/checkout@v7.0.1'
         - 'ludeeus/action-shellcheck@2.0.0'
@@ -47,12 +47,12 @@ workflows:
         - 'hashicorp/setup-terraform@v4.0.1'
     '.github/workflows/lint-toml.yml':
         - 'actions/checkout@v7.0.1'
-        - 'tombi-toml/setup-tombi@v1.11.3'
+        - 'tombi-toml/setup-tombi@v1.12.0'
     '.github/workflows/lint-uv.yml':
         - 'actions/checkout@v7.0.1'
         - 'astral-sh/setup-uv@v10.4.2'
     '.github/workflows/skip-check.yml':
-        - 'fkirc/skip-duplicate-actions@v5.3.2'
+        - 'fkirc/skip-duplicate-actions@v5.3.3'
     '.github/workflows/update-tags.yml':
         - 'actions/checkout@v7.0.1'
         - 'rickstaa/action-create-tag@v1.7.2'
@@ -129,9 +129,9 @@ dependencies:
         commit: 'sha1-683b588c487a69d01f6c6ddf40f036ff682cc2c8'
         owner_id: 1940490
         repo_id: 260749683
-    'fkirc/skip-duplicate-actions@v5.3.2':
-        ref: 'v5.3.2'
-        commit: 'sha1-b974a9395958c231af965b70070979a577efa578'
+    'fkirc/skip-duplicate-actions@v5.3.3':
+        ref: 'v5.3.3'
+        commit: 'sha1-68d9818f695f5790eaca026a4c1531c4985ccc4b'
         owner_id: 17876666
         repo_id: 296902892
     'hashicorp/setup-terraform@v4.0.1':
@@ -186,13 +186,13 @@ dependencies:
         commit: 'sha1-2da136927bd4a73596db63044b504547c62cb854'
         owner_id: 74564708
         repo_id: 216581567
-    'taiki-e/install-action@v2.90.12':
-        ref: 'v2.90.12'
-        commit: 'sha1-43dc658ea8a4fa76c68a84c0acd17c34169b6e2a'
+    'taiki-e/install-action@v2.90.18':
+        ref: 'v2.90.18'
+        commit: 'sha1-ddbdb3c12fbe943b2930a6348dda5ca57d70454f'
         owner_id: 43724913
         repo_id: 442947557
-    'tombi-toml/setup-tombi@v1.11.3':
-        ref: 'v1.11.3'
-        commit: 'sha1-7417bd6e820cf0d4f89d77b48d13ba5d060435bf'
+    'tombi-toml/setup-tombi@v1.12.0':
+        ref: 'v1.12.0'
+        commit: 'sha1-8b065414db3c89093b6300c6910167ffe30cd621'
         owner_id: 192336641
         repo_id: 980084562
