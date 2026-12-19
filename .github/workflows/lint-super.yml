@@ -38,6 +38,7 @@ jobs:
           curl -fsSL "$BASE_URL/boilerplate/super-config.env" \
             | grep -v '^#' | grep -v '^$' | sed 's/="\(.*\)"$/=\1/' >> "$GITHUB_ENV"
           TO_COPY=(
+            actionlint.yml
             .jscpd.json
             .markdown-lint.yaml
             .yaml-lint.yaml
