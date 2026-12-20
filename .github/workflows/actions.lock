@@ -26,10 +26,6 @@ workflows:
         - 'actions/checkout@v7.0.1'
     '.github/workflows/lint-go.yml':
         - 'louisbrunner/.github@main'
-    '.github/workflows/lint-odin.yml':
-        - 'actions/checkout@v7.0.1'
-        - 'laytan/setup-odin@v2.12.2'
-        - 'louisbrunner/.github@main'
     '.github/workflows/lint-rust.yml':
         - 'actions/checkout@v7.0.1'
         - 'dtolnay/rust-toolchain@v1'
@@ -144,11 +140,6 @@ dependencies:
         commit: 'sha1-61b4d1d396f5b2e7d6bb6fefdce3dc38d1a13445'
         owner_id: 111438175
         repo_id: 362126375
-    'laytan/setup-odin@v2.12.2':
-        ref: 'v2.12.2'
-        commit: 'sha1-8536d8fa450ec6f1bd9ddc84bbaaf16296c0051d'
-        owner_id: 20369598
-        repo_id: 683489779
     'louisbrunner/.github@main':
         ref: 'main'
         commit: 'sha1-47b9a7d2327cfa4b0ff8f74867ad23855e78c682'
