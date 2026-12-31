@@ -40,7 +40,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up shfmt
-        uses: mfinelli/setup-shfmt@v4.0.1
+        uses: mfinelli/setup-shfmt@v5.0.0
         with:
           shfmt-version: ${{ inputs.shfmt-version }}
 
