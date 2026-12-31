@@ -29,7 +29,7 @@ workflows:
     '.github/workflows/lint-rust.yml':
         - 'actions/checkout@v7.0.1'
         - 'dtolnay/rust-toolchain@v1'
-        - 'taiki-e/install-action@v2.91.3'
+        - 'taiki-e/install-action@v2.91.7'
     '.github/workflows/lint-sh.yml':
         - 'actions/checkout@v7.0.1'
         - 'ludeeus/action-shellcheck@2.0.0'
@@ -43,7 +43,7 @@ workflows:
         - 'hashicorp/setup-terraform@v4.0.1'
     '.github/workflows/lint-toml.yml':
         - 'actions/checkout@v7.0.1'
-        - 'tombi-toml/setup-tombi@v1.12.0'
+        - 'tombi-toml/setup-tombi@v1.12.4'
     '.github/workflows/lint-uv.yml':
         - 'actions/checkout@v7.0.1'
         - 'astral-sh/setup-uv@v10.4.2'
@@ -177,13 +177,13 @@ dependencies:
         commit: 'sha1-2da136927bd4a73596db63044b504547c62cb854'
         owner_id: 74564708
         repo_id: 216581567
-    'taiki-e/install-action@v2.91.3':
-        ref: 'v2.91.3'
-        commit: 'sha1-501bf3595e5fdb7b77ce4ef5d2296dfecfe6602c'
+    'taiki-e/install-action@v2.91.7':
+        ref: 'v2.91.7'
+        commit: 'sha1-4fead11d320dd82fe0017341561c0da863a5896b'
         owner_id: 43724913
         repo_id: 442947557
-    'tombi-toml/setup-tombi@v1.12.0':
-        ref: 'v1.12.0'
-        commit: 'sha1-8b065414db3c89093b6300c6910167ffe30cd621'
+    'tombi-toml/setup-tombi@v1.12.4':
+        ref: 'v1.12.4'
+        commit: 'sha1-3a3091358dce30045a606a22c630fa570fafe840'
         owner_id: 192336641
         repo_id: 980084562

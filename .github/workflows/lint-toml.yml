@@ -24,7 +24,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Tombi
-        uses: tombi-toml/setup-tombi@v1.12.0
+        uses: tombi-toml/setup-tombi@v1.12.4
         with:
           version: ${{ inputs.tombi-version }}
           enable-cache: true
