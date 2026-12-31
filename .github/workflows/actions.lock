@@ -33,7 +33,7 @@ workflows:
     '.github/workflows/lint-sh.yml':
         - 'actions/checkout@v7.0.1'
         - 'ludeeus/action-shellcheck@2.0.0'
-        - 'mfinelli/setup-shfmt@v4.0.1'
+        - 'mfinelli/setup-shfmt@v5.0.0'
     '.github/workflows/lint-super.yml':
         - 'actions/checkout@v7.0.1'
         - 'super-linter/super-linter@v9.0.0'
@@ -157,9 +157,9 @@ dependencies:
         commit: 'sha1-00cae500b08a931fb5698e11e79bfbd38e612a38'
         owner_id: 15093472
         repo_id: 174679242
-    'mfinelli/setup-shfmt@v4.0.1':
-        ref: 'v4.0.1'
-        commit: 'sha1-a25fda4c1fe115aec0f85e04126610841bc3141d'
+    'mfinelli/setup-shfmt@v5.0.0':
+        ref: 'v5.0.0'
+        commit: 'sha1-3322b7e3451eefe35e3b34bc5f22218f232096f2'
         owner_id: 3173946
         repo_id: 403684074
     'oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6':
